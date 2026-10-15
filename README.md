@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="120" alt="futures-sim-trading-terminal"></p>
+
 # 国内期货量化模拟交易终端
 
 > 配套「[国内期货数据终端](https://github.com/chenzhuanxin/china-futures-data-terminal)」的**量化模拟交易面板**。
